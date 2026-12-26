@@ -52,12 +52,12 @@ Remote Agent；协议、存储键、路由和前端客户端仍沿用 `qwenpaw` 
 qwenpaw plugin install /path/to/qwenpaw-channel-page-assist
 ```
 
-宿主尚未安装时先执行 `pip install qwenpaw==2.2.2.post1`。
+宿主尚未安装时先执行 `pip install qwenpaw==2.3.1.post1`。
 更新插件代码后执行 `qwenpaw plugin install /path/to/qwenpaw-channel-page-assist --force`，
 再重启宿主；安装目录是宿主管理的副本，不会随仓库编辑自动更新。
 不需要构建 QwenPaw Console，也不需要设置 `PYTHONPATH`。
 
-两条安装前提（实测于 QwenPaw 2.2.2.post1）：
+两条安装前提（实测于 QwenPaw 2.3.1.post1）：
 
 - 宿主用自身 Python 环境的 pip 安装 `requirements.txt`，该 pip 不得低于 `26.2.2`，
   否则安装会在依赖步骤被判为不安全并整体回滚。

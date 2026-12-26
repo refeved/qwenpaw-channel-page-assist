@@ -65,13 +65,13 @@ Install this repository root in a terminal that already has a complete QwenPaw r
 qwenpaw plugin install /path/to/qwenpaw-channel-page-assist
 ```
 
-If the host is not installed yet, run `pip install qwenpaw==2.2.2.post1` first.
+If the host is not installed yet, run `pip install qwenpaw==2.3.1.post1` first.
 After changing plugin code, run
 `qwenpaw plugin install /path/to/qwenpaw-channel-page-assist --force` and restart the
 host; the install directory is a host-managed copy and does not track repository edits.
 Building the QwenPaw Console is not required, and no `PYTHONPATH` setup is needed.
 
-Two installation prerequisites (verified on QwenPaw 2.2.2.post1):
+Two installation prerequisites (verified on QwenPaw 2.3.1.post1):
 
 - The host installs `requirements.txt` with pip from its own Python environment; that
   pip must be at least `26.2.2`, or the install is judged unsafe at the dependency step
