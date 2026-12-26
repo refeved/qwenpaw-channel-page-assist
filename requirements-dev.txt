@@ -1,4 +1,4 @@
 -r requirements.txt
-qwenpaw==2.2.2.post1
+qwenpaw==2.3.1.post1
 pytest>=8
 pytest-asyncio>=0.24
