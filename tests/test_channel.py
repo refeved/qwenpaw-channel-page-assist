@@ -56,6 +56,9 @@ class MemoryChats:
     async def mark_chat_finished(self, chat_id, finished_at):
         pass
 
+    async def can_start_run(self, chat_id):
+        return True
+
 
 def make_channel(port, workspace_dir=None):
     from qwenpaw.app.task_tracker import TaskTracker
